@@ -26,5 +26,6 @@ terraform.rc
 .vscode/
 .idea/
 .DS_Store
+.claude/settings.local.json
 
 # Do NOT ignore .terraform.lock.hcl. It pins provider versions and should be committed.
