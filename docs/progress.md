@@ -11,7 +11,7 @@ Schedule: Monday 4 January to Sunday 28 March 2027, about 6–8 hours a week.
 - [x] 1.2 Create the GitHub repo and push this scaffold
 - [x] 1.3 First Terraform run: init, validate, plan with no cloud
 - [x] 1.4 Pin Terraform and provider versions
-- [ ] 1.5 Configure TFLint
+- [x] 1.5 Configure TFLint
 - [ ] 1.6 Add pre-commit hooks
 
 ### Week 2: your first module ([guide](guide/phase-1/week-02-first-module.md))
