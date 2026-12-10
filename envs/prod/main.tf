@@ -1,7 +1,7 @@
 variable "environment" {
   type        = string
   description = "Short environment name."
-  default     = "dev"
+  default     = "prod"
 }
 
 locals {
