@@ -172,7 +172,7 @@ terraform {
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
-      version = "~> 4.0"
+      version = "~> 5.0"
     }
   }
 }
@@ -192,10 +192,10 @@ Copy `main.tf` and `versions.tf` to `envs/prod`, change the `environment` defaul
 `envs/dev/.terraform.lock.hcl` exists and lists `hashicorp/azurerm`.
 
 ### Self-check
-- What does `~> 4.0` allow? Would it allow `4.12.0`? `5.0.0`?
+- What does `~> 5.0` allow? Would it allow `5.16.0`? `6.0.0`?
 
 ### Common mistakes
-- Pinning an exact patch version (`= 4.1.0`) everywhere, which makes upgrades painful. Use pessimistic constraints in modules and let the lock file pin exact versions.
+- Pinning an exact patch version (`= 5.16.0`) everywhere, which makes upgrades painful. Use pessimistic constraints in modules and let the lock file pin exact versions.
 
 ### Learn more
 - [Version constraints](https://developer.hashicorp.com/terraform/language/expressions/version-constraints)
