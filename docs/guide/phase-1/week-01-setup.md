@@ -218,7 +218,7 @@ plugin "terraform" {
 
 plugin "azurerm" {
   enabled = true
-  version = "0.27.0" # check https://github.com/terraform-linters/tflint-ruleset-azurerm/releases for the latest
+  version = "0.33.0" # check https://github.com/terraform-linters/tflint-ruleset-azurerm/releases for the latest
   source  = "github.com/terraform-linters/tflint-ruleset-azurerm"
 }
 ```
